@@ -16,9 +16,21 @@
 (physics simulations such as bouncing balls and marble races) and uploads them to
 <strong>the owner's own YouTube channel</strong> on a schedule, using the YouTube Data API.</p>
 <p>The tool is not offered to the public, and it has no other users.</p>
+<p>This app uses <strong>YouTube API Services</strong> (YouTube Data API v3, method <code>videos.insert</code>,
+scope <code>youtube.upload</code>). By using it you agree to the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+<h2>How it works</h2>
+<ol>
+  <li>The channel owner signs in once with Google (OAuth 2.0) and grants the <code>youtube.upload</code> permission.</li>
+  <li>Every day the tool renders new original videos.</li>
+  <li>It uploads them to the owner's channel as private videos with a scheduled publish time
+      (source code: <a href="upload_youtube.py">upload_youtube.py</a>).</li>
+</ol>
 <ul>
   <li><a href="privacy.html">Privacy Policy</a></li>
+  <li><a href="terms.html">Terms of Service</a></li>
   <li><a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a></li>
+  <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
 </ul>
 </body>
 </html>
